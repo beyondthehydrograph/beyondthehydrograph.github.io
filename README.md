@@ -1,2 +1,2 @@
 # Beyond the Hydrograph
-Coming soon...
+A journal of hydrologic theory and fundamental discovery
